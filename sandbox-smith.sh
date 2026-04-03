@@ -5,5 +5,5 @@ if [ -e .ignore/.tmp ]; then
 fi
 
 mkdir -p .ignore/.tmp
-cp -r src .ignore/.tmp && npm --prefix submodules/condsmith run format:smith ../../.ignore/.tmp
+cp -r src .ignore/.tmp && pnpm --prefix submodules/condsmith run format:smith ../../.ignore/.tmp
 
