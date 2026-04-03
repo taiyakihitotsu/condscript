@@ -1,4 +1,4 @@
 #!/bin/bash
-npm run check
-npm run check:test
-npm run format:smith
+pnpm check
+pnpm check:test
+pnpm format:smith
